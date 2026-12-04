@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84136264964",
+    "project_id": "hadirgo-pkl",
+    "storage_bucket": "hadirgo-pkl.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84136264964:android:9b79599ac9f9518af9fc51",
+        "android_client_info": {
+          "package_name": "com.example.hadirgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGnG_dLDxBE41d7AhBapwQU-c_OJ1jwtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

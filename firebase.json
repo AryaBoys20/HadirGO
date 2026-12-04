@@ -1,0 +1,28 @@
+{
+    "flutter":  {
+                    "platforms":  {
+                                      "android":  {
+                                                      "default":  {
+                                                                      "projectId":  "hadirgo-pkl",
+                                                                      "appId":  "1:84136264964:android:9b79599ac9f9518af9fc51",
+                                                                      "fileOutput":  "android/app/google-services.json"
+                                                                  }
+                                                  },
+                                      "dart":  {
+                                                   "lib/firebase_options.dart":  {
+                                                                                     "projectId":  "hadirgo-pkl",
+                                                                                     "configurations":  {
+                                                                                                            "android":  "1:84136264964:android:9b79599ac9f9518af9fc51",
+                                                                                                            "ios":  "1:84136264964:ios:845dd6dbc375ea1df9fc51",
+                                                                                                            "macos":  "1:84136264964:ios:845dd6dbc375ea1df9fc51",
+                                                                                                            "web":  "1:84136264964:web:139a59169e1eabfdf9fc51",
+                                                                                                            "windows":  "1:84136264964:web:37e019284993937af9fc51"
+                                                                                                        }
+                                                                                 }
+                                               }
+                                  }
+                },
+    "firestore":  {
+                      "indexes":  "firestore.indexes.json"
+                  }
+}

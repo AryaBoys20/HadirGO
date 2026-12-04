@@ -1,0 +1,39 @@
+name: hadirgo
+description: "Aplikasi absensi PKL HadirGo - Smart Attendance Management"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # === Firebase (versi sesuai pubspec.lock kamu) ===
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+
+  # === UI & Utilities ===
+  google_fonts: ^6.2.1     # WAJIB: diperlukan untuk tema font
+  intl: ^0.19.0
+
+  # === QR ===
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Aktifkan kalau folder assets/logo/ sudah ada
+  # assets:
+  #   - assets/logo/
